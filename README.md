@@ -1,6 +1,6 @@
 # Murat Tokaç
 
-Back-end software development student at Sakarya University of Applied Sciences (Bursa, Türkiye).
+Back-end software development student at Sakarya University of Applied Sciences, based in Bursa, Türkiye.
 I work mostly with C#, ASP.NET Core and SQL Server.
 
 In summer 2026 I did a 30-day IT internship at AUNDE Teknik, where I built three UiPath robots and a

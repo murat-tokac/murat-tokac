@@ -10,6 +10,7 @@ layered ASP.NET Core API.
 
 | Project | What it is | Built with |
 |---|---|---|
+| [Fatura Lens](https://github.com/murat-tokac/fatura-lens) ([open](https://murat-tokac.github.io/fatura-lens/)) | Reads Turkish and European e-invoices in the browser and marks what is wrong with them | C#, Blazor WebAssembly, xUnit |
 | [Ne Kadardı?](https://github.com/murat-tokac/ne-kadardi) ([play](https://murat-tokac.github.io/ne-kadardi/)) | A browser game where you guess past prices in Türkiye, with a source for every price | JavaScript, PWA, GitHub Actions |
 | [NorthwindBackend](https://github.com/murat-tokac/NorthwindBackend) | Layered Web API with JWT login and role-based access | C#, ASP.NET Core, EF Core, Autofac |
 | [Arabam.com price analyzer](https://github.com/murat-tokac/ArabamCom_Fiyat_Analiz_Robotu) | Robot that collects car listings and writes an Excel report | UiPath |
